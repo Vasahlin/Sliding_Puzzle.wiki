@@ -8,11 +8,9 @@ CHECKLIST:
 <h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
 int boardHeight, boardWidth -> dimensions for the board. Set by parameters of constructor.<br>
-
 Tile[][] tiles - > A tile object has a JPanel field and this 2d-array constitutes the game board.<br>
-
 GameLogic gameLogic - > a reference to the game board is passed to the constructor of the game logic object.<br>
-
+<br>
 <b>METHODS:</b><br> 
 createGameBoard() - > Returns a JPanel including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.<br>
 generateShuffledValues() - > Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.<br>
@@ -26,7 +24,7 @@ lockGameState() - > Called when the puzzle is solved and disables all tiles.<br>
 int emptyTileCol, emptyTileRow - > Keeps track of the XY coordinates of the blank tile<br>
 int[] solvedOrder - > Keeps track of the puzzle key. Example: a 2x2 puzzle will a array {1,2,3}<br>
 GameBoard board - > a reference to the game board object and entailed tiles<br>
-
+<br>
 <b>METHODS:</b><br>
 isValidMove(int row, int col) - > Checks if the horizontal or vertical distance from pressed tile is within limits.<br>
 moveTile(int row, int col) - > Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br>
