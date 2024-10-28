@@ -9,8 +9,11 @@ CLASS: GameBoard<br>
 <br>
 FIELDS:<br>
 int boardHeight, boardWidth -> dimensions for the board. Set by parameters of constructor.<br>
+<br>
 Tile[][] tiles -> A tile object has a JPanel field and this 2d-array constitutes the game board.<br>
+<br>
 GameLogic gameLogic -> a reference to the game board is passed to the constructor of the game logic object.<br>
+<br>
 METHODS:<br> 
 generateMainFrame()<br>
 generateTiles()<br>
