@@ -1,9 +1,9 @@
 <h1>CHECKLIST:</h1>
-1. Öppna ett repo KLART
-2. Fixa tillgänglighet KLART
-3. Skriva GameBoard 
-4. Skriva GameLogic 
-5. Skriva GameWindow
+1. Öppna ett repo KLART<br>
+2. Fixa tillgänglighet KLART<br>
+3. Skriva GameBoard<br>
+4. Skriva GameLogic<br> 
+5. Skriva GameWindow<br>
 
 <h1><b>CLASS: Tile</b></h1>
 <b>FIELDS:</b><br>
