@@ -26,6 +26,7 @@ moveTile(int row, int col) -> Updates coordinates from blank tile. Swaps values 
 isPuzzledSolved() -> Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br><br>
 bottomRightTileEmpty() -> used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br><br>
 setEmptyTile(int x, int y) -> called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.<br><br>
+setSolvedOrder(ArrayList<Integer> solvedOrder) -> sets the pattern for the solved puzzle. Called while creating the gameboard.<br><br>
 
 <br>
 <br>
