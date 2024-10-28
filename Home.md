@@ -39,7 +39,7 @@ int[] solvedOrder - > 'Keeps track of the puzzle key. Example: a 2x2 puzzle will
 GameBoard board - > 'A reference to the game board object and entailed tiles.'<br>
 <br>
 <b>METHODS:</b><br>
-void performAction(row, col) - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br>
+void performAction(row, col) - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br><br>
 
 boolean isValidMove(int row, int col) - > 'Checks if the horizontal or vertical distance from pressed tile is within limits.'<br>
 
