@@ -3,12 +3,16 @@ Lösningsbart system
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
 KLASS: GameBoard
+
 METHOD: generateMainFrame()
+
 METHOD: generateTiles()
 
 
 KLASS: GameLogic
+
 METHOD: isAdjentToEmpty()
+
 METHOD: isPuzzledSolved()
 
 
