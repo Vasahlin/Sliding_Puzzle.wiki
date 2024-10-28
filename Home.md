@@ -8,7 +8,8 @@ Lösningsbart system
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
 CLASS: GameBoard<br>
-
+<br>
+<br>
 METHOD: generateMainFrame()
 
 METHOD: generateTiles()
