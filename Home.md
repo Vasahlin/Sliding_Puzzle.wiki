@@ -39,7 +39,6 @@ setSolvedOrder(ArrayList<Integer> solvedOrder) - > sets the pattern for the solv
 
 <h1><b>CLASS: GameWindow</b></h1>
 Draws the game and potentially other features such as player moves, score keeping etc.
-<br>
-<br>
-Lösningsbart system
+
+<h1><b>Resources:</b></h1>
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
