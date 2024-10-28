@@ -27,22 +27,22 @@ void lockGameState() - > 'Called when the puzzle is solved and disables all tile
 <br>
 <b>INNER CLASS: buttonListener implements ActionListener</b><br> 
 FIELDS: int row, col - > 'keeps track of where the button is located in the grid.'<br>
-METHOD: actionPerformed() - > calls performAction in game logic class and passes the row and column of the button pressed.<br> 
+METHOD: actionPerformed() - > 'calls performAction in game logic class and passes the row and column of the button pressed.'<br> 
 
 <h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
-int emptyTileCol, emptyTileRow - > Keeps track of the XY coordinates of the blank tile<br>
-int[] solvedOrder - > Keeps track of the puzzle key. Example: a 2x2 puzzle will produce a array {1,2,3}<br>
-GameBoard board - > a reference to the game board object and entailed tiles<br>
+int emptyTileCol, emptyTileRow - > 'Keeps track of the XY coordinates of the blank tile.'<br>
+int[] solvedOrder - > 'Keeps track of the puzzle key. Example: a 2x2 puzzle will produce a array {1,2,3}.'<br>
+GameBoard board - > 'A reference to the game board object and entailed tiles.'<br>
 <br>
 <b>METHODS:</b><br>
-void performAction(row, col) - > calls isPuzzledSolved() if the return value of isValidMove is true.<br>
-boolean isValidMove(int row, int col) - > Checks if the horizontal or vertical distance from pressed tile is within limits.<br>
-boolean moveTile(int row, int col) - > Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br>
-boolean isPuzzledSolved() - > Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br>
-boolean bottomRightTileEmpty() - > used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br>
-void setEmptyTile(int x, int y) - > called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.<br>
-void setSolvedOrder(ArrayList<Integer> solvedOrder) - > sets the pattern for the solved puzzle. Called while creating the gameboard.<br>
+void performAction(row, col) - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br>
+boolean isValidMove(int row, int col) - > 'Checks if the horizontal or vertical distance from pressed tile is within limits.'<br>
+boolean moveTile(int row, int col) - > 'Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.'<br>
+boolean isPuzzledSolved() - > 'Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.'<br>
+boolean bottomRightTileEmpty() - > 'Used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.'<br>
+void setEmptyTile(int x, int y) - > 'Called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.'<br>
+void setSolvedOrder(ArrayList<Integer> solvedOrder) - > 'Sets the pattern for the solved puzzle. Called while creating the gameboard.'<br>
 
 <h1><b>CLASS: GameWindow</b></h1>
 Draws the game and potentially other features such as player moves, score keeping etc.<br>
