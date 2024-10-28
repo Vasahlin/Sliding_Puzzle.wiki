@@ -40,11 +40,17 @@ GameBoard board - > 'A reference to the game board object and entailed tiles.'<b
 <br>
 <b>METHODS:</b><br>
 void performAction(row, col) - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br>
+
 boolean isValidMove(int row, int col) - > 'Checks if the horizontal or vertical distance from pressed tile is within limits.'<br>
+
 boolean moveTile(int row, int col) - > 'Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.'<br>
+
 boolean isPuzzledSolved() - > 'Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.'<br>
+
 boolean bottomRightTileEmpty() - > 'Used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.'<br>
+
 void setEmptyTile(int x, int y) - > 'Called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.'<br>
+
 void setSolvedOrder(ArrayList<Integer> solvedOrder) - > 'Sets the pattern for the solved puzzle. Called while creating the gameboard.'<br>
 
 <h1><b>CLASS: GameWindow</b></h1>
