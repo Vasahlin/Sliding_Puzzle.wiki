@@ -37,6 +37,8 @@ bottomRightTileEmpty() - > used in isPuzzleSolved. Rule set specifies the bottom
 setEmptyTile(int x, int y) - > called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.<br>
 setSolvedOrder(ArrayList<Integer> solvedOrder) - > sets the pattern for the solved puzzle. Called while creating the gameboard.<br>
 
+<h1><b>CLASS: GameWindow</b></h1>
+Draws the game and potentially other features such as player moves, score keeping etc.
 <br>
 <br>
 Lösningsbart system
