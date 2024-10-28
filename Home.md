@@ -21,8 +21,11 @@ GameLogic gameLogic - > 'a reference to the game board is passed to the construc
 <br>
 <b>METHODS:</b><br> 
 JPanel createGameBoard() - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br>
+
 Array<Integer> generateShuffledValues() - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
-void setEmptyTile() - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br>
+
+void setEmptyTile() - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br
+
 void lockGameState() - > 'Called when the puzzle is solved and disables all tiles.'<br>
 <br>
 <b>INNER CLASS: buttonListener implements ActionListener</b><br> 
