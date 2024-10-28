@@ -16,7 +16,9 @@ Getter<br>
 <h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
 int boardHeight, boardWidth -> 'dimensions for the board. Set by parameters of constructor.'<br>
+
 Tile[][] tiles - > 'A tile object has a JPanel field and this 2d-array constitutes the game board.'<br>
+
 GameLogic gameLogic - > 'a reference to the game board is passed to the constructor of the game logic object.'<br>
 <br>
 <b>METHODS:</b><br> 
@@ -35,7 +37,9 @@ METHOD: <i>actionPerformed()</i> - > 'calls performAction in game logic class an
 <h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
 int emptyTileCol, emptyTileRow - > 'Keeps track of the XY coordinates of the blank tile.'<br>
+
 int[] solvedOrder - > 'Keeps track of the puzzle key. Example: a 2x2 puzzle will produce a array {1,2,3}.'<br>
+
 GameBoard board - > 'A reference to the game board object and entailed tiles.'<br>
 <br>
 <b>METHODS:</b><br>
