@@ -4,8 +4,9 @@
 3. Skriva GameBoard<br>
 4. Skriva GameLogic<br> 
 5. Skriva GameWindow<br>
-6. Implementera logik så alla genererade pussel går att lösa<br>
-7. Features?<br>
+6. Implementera show case-bräde<br>
+7. Implementera logik så alla genererade pussel går att lösa<br>
+8. Features?<br>
 
 <h1><b>RECORD: Tile</b></h1>
 <b>FIELDS:</b><br>
