@@ -9,25 +9,18 @@ https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
 CLASS: GameBoard<br>
 METHODS:<br> 
-<br>
 generateMainFrame()<br>
 generateTiles()<br>
 <br>
 <br>
 CLASS: GameLogic<br>
-
-
-
-FIELDS: 
-
-
-int emptyTileCol, emptyTileRow -> Keeps track of the XY coordinates of the blank tile
-
-
-int[] solvedOrder -> Keeps track of the puzzle key. Example: a 2x2 puzzle will a array {1,2,3}
-
-
-GameBoard board -> a reference to the game board object and entailed tiles
+FIELDS:<br>
+int emptyTileCol, emptyTileRow -> Keeps track of the XY coordinates of the blank tile<br>
+<br>
+int[] solvedOrder -> Keeps track of the puzzle key. Example: a 2x2 puzzle will a array {1,2,3}<br>
+<br>
+GameBoard board -> a reference to the game board object and entailed tiles<br>
+<br>
 
 
 METHODS:
