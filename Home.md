@@ -20,17 +20,17 @@ Tile[][] tiles - > 'A tile object has a JPanel field and this 2d-array constitut
 GameLogic gameLogic - > 'a reference to the game board is passed to the constructor of the game logic object.'<br>
 <br>
 <b>METHODS:</b><br> 
-<i>JPanel createGameBoard()</i> - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br><br>
+JPanel <i>createGameBoard()</i> - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br><br>
 
-Array<Integer> generateShuffledValues() - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
+Array<Integer> <i>generateShuffledValues()</i> - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
 
-void setEmptyTile() - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br
+void <i>setEmptyTile()</i> - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br
 
-void lockGameState() - > 'Called when the puzzle is solved and disables all tiles.'<br>
+void <i>lockGameState()</i> - > 'Called when the puzzle is solved and disables all tiles.'<br>
 <br>
 <b>INNER CLASS: buttonListener implements ActionListener</b><br> 
 FIELDS: int row, col - > 'keeps track of where the button is located in the grid.'<br>
-METHOD: actionPerformed() - > 'calls performAction in game logic class and passes the row and column of the button pressed.'<br> 
+METHOD: <i>actionPerformed()</i> - > 'calls performAction in game logic class and passes the row and column of the button pressed.'<br> 
 
 <h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
@@ -39,19 +39,19 @@ int[] solvedOrder - > 'Keeps track of the puzzle key. Example: a 2x2 puzzle will
 GameBoard board - > 'A reference to the game board object and entailed tiles.'<br>
 <br>
 <b>METHODS:</b><br>
-void performAction(row, col) - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br><br>
+void <i>performAction(row, col)</i> - > 'Calls isPuzzledSolved() if the return value of isValidMove is true.'<br><br>
 
-boolean isValidMove(int row, int col) - > 'Checks if the horizontal or vertical distance from pressed tile is within limits.'<br>
+boolean <i>isValidMove(int row, int col)</i> - > 'Checks if the horizontal or vertical distance from pressed tile is within limits.'<br>
 
-boolean moveTile(int row, int col) - > 'Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.'<br>
+boolean <i>moveTile(int row, int col)</i> - > 'Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.'<br>
 
-boolean isPuzzledSolved() - > 'Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.'<br>
+boolean <i>isPuzzledSolved()</i> - > 'Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.'<br>
 
-boolean bottomRightTileEmpty() - > 'Used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.'<br>
+boolean <i>bottomRightTileEmpty()</i> - > 'Used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.'<br>
 
-void setEmptyTile(int x, int y) - > 'Called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.'<br>
+void <i>setEmptyTile(int x, int y)</i> - > 'Called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.'<br>
 
-void setSolvedOrder(ArrayList<Integer> solvedOrder) - > 'Sets the pattern for the solved puzzle. Called while creating the gameboard.'<br>
+void <i>setSolvedOrder(ArrayList<Integer> solvedOrder)</i> - > 'Sets the pattern for the solved puzzle. Called while creating the gameboard.'<br>
 
 <h1><b>CLASS: GameWindow</b></h1>
 Draws the game and potentially other features such as player moves, score keeping etc.<br>
