@@ -1,27 +1,47 @@
+CHECKLIST:
+1. Öppna ett repo KLART
+2. Fixa tillgänglighet KLART
+
+
 
 Lösningsbart system
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
-KLASS: GameBoard
+CLASS: GameBoard
 
 METHOD: generateMainFrame()
 
 METHOD: generateTiles()
 
 
-KLASS: GameLogic
+CLASS: GameLogic
 
-METHOD: isAdjentToEmpty()
 
-METHOD: isPuzzledSolved()
+
+FIELDS: 
+
+
+int emptyTileCol, emptyTileRow -> Keeps track of the XY coordinates of the blank tile
+
+
+int[] solvedOrder -> Keeps track of the puzzle key. Example: a 2x2 puzzle will a array {1,2,3}
+
+
+GameBoard board -> a reference to the game board object and entailed tiles
+
+
+METHODS:
+
+isAdjentToEmpty()
+
+isPuzzledSolved()
 
 
 KLASS: GameState
 METHOD: moveTile()
 
 
-1. Öppna ett repo KLART
-2. Fixa tillgänglighet KLART
+
 
 Klass Tile:
 JButton
