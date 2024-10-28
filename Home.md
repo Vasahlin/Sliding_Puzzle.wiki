@@ -30,7 +30,7 @@ lockGameState() - > Called when the puzzle is solved and disables all tiles.<br>
 <h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
 int emptyTileCol, emptyTileRow - > Keeps track of the XY coordinates of the blank tile<br>
-int[] solvedOrder - > Keeps track of the puzzle key. Example: a 2x2 puzzle will a array {1,2,3}<br>
+int[] solvedOrder - > Keeps track of the puzzle key. Example: a 2x2 puzzle will produce a array {1,2,3}<br>
 GameBoard board - > a reference to the game board object and entailed tiles<br>
 <br>
 <b>METHODS:</b><br>
