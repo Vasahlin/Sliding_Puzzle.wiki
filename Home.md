@@ -30,12 +30,12 @@ int[] solvedOrder - > Keeps track of the puzzle key. Example: a 2x2 puzzle will 
 GameBoard board - > a reference to the game board object and entailed tiles<br>
 <br>
 <b>METHODS:</b><br>
-isValidMove(int row, int col) - > Checks if the horizontal or vertical distance from pressed tile is within limits.<br><br>
-moveTile(int row, int col) - > Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br><br>
-isPuzzledSolved() - > Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br><br>
-bottomRightTileEmpty() - > used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br><br>
-setEmptyTile(int x, int y) - > called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.<br><br>
-setSolvedOrder(ArrayList<Integer> solvedOrder) - > sets the pattern for the solved puzzle. Called while creating the gameboard.<br><br>
+isValidMove(int row, int col) - > Checks if the horizontal or vertical distance from pressed tile is within limits.<br>
+moveTile(int row, int col) - > Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br>
+isPuzzledSolved() - > Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br>
+bottomRightTileEmpty() - > used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br>
+setEmptyTile(int x, int y) - > called while game board is created and in method moveTile. Updates fields representing the XY coordinates for the blank tile.<br>
+setSolvedOrder(ArrayList<Integer> solvedOrder) - > sets the pattern for the solved puzzle. Called while creating the gameboard.<br>
 
 <br>
 <br>
