@@ -25,6 +25,7 @@ isValidMove(int row, int col) -> Checks if the horizontal or vertical distance f
 moveTile(int row, int col) -> Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br><br>
 isPuzzledSolved() -> Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br><br>
 bottomRightTileEmpty() -> used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br><br>
+setEmptyTile(int x, int y) -> called in method moveTile and updates corresponding fields<br><br>
 
 <br>
 <br>
