@@ -4,6 +4,7 @@
 3. Skriva GameBoard<br>
 4. Skriva GameLogic<br> 
 5. Skriva GameWindow<br>
+6. Features?<br>
 
 <h1><b>CLASS: Tile</b></h1>
 <b>FIELDS:</b><br>
