@@ -20,9 +20,9 @@ Tile[][] tiles - > 'A tile object has a JPanel field and this 2d-array constitut
 GameLogic gameLogic - > 'a reference to the game board is passed to the constructor of the game logic object.'<br>
 <br>
 <b>METHODS:</b><br> 
-JPanel createGameBoard() - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br>
+JPanel createGameBoard() - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br><br>
 
-Array<Integer> generateShuffledValues() - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br><br>
+Array<Integer> generateShuffledValues() - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
 
 void setEmptyTile() - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br
 
