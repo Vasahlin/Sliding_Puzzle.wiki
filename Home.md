@@ -21,10 +21,10 @@ int[] solvedOrder -> Keeps track of the puzzle key. Example: a 2x2 puzzle will a
 GameBoard board -> a reference to the game board object and entailed tiles<br>
 <br>
 METHODS:<br>
-isValidMove(int row, int col) -> Checks if the horizontal or vertical distance from pressed tile is within limits<br>
-moveTile(int row, int col) -> Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set<br>
-isPuzzledSolved() -> Iterates through game board tiles and checks if value pattern corresponds to solvedOrder <br>
-bottomRightTileEmpty() -> used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank<br>
+isValidMove(int row, int col) -> Checks if the horizontal or vertical distance from pressed tile is within limits.<br><br>
+moveTile(int row, int col) -> Updates coordinates from blank tile. Swaps values between empty and pressed tile if allowed by rule set.<br><br>
+isPuzzledSolved() -> Iterates through game board tiles and checks if value pattern corresponds to solvedOrder.<br><br>
+bottomRightTileEmpty() -> used in isPuzzleSolved. Rule set specifies the bottom right tile has to be blank.<br><br>
 
 <br>
 <br>
