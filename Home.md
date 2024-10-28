@@ -4,8 +4,6 @@ CHECKLIST:
 
 
 
-Lösningsbart system
-https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
 CLASS: GameBoard<br>
 METHODS:<br> 
@@ -26,19 +24,6 @@ METHODS:<br>
 isAdjentToEmpty()<br>
 isPuzzledSolved()<br>
 <br>
-CLASS: GameState<br>
-METHODS:<br>
-moveTile()
-
-
-
-
-Klass Tile:
-JButton
-value: 0 - max
-
-Klass: GameBoard
-Tile[][]
-int boardHeight, boardWeidth
-list<int> storlek height * weidth
-list.shuffle {2,5,}
+<br>
+Lösningsbart system
+https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
