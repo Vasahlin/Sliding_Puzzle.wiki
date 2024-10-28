@@ -7,7 +7,7 @@ CHECKLIST:
 Lösningsbart system
 https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 
-CLASS: GameBoard<br>
+CLASS: GameBoard
 <br>
 <br>
 METHOD: generateMainFrame()
