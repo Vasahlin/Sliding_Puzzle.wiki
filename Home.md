@@ -1,9 +1,13 @@
-CHECKLIST:
+<h1>CHECKLIST:</h1>
 1. Öppna ett repo KLART
 2. Fixa tillgänglighet KLART
+3. Skriva GameBoard 
+4. Skriva GameLogic 
+5. Skriva GameWindow
 
-
-
+<h1><b>CLASS: Tile</b></h1>
+<b>FIELDS:</b><br>
+JButton button -> represents a tile in the game.<br>
 
 <h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
