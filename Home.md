@@ -6,11 +6,18 @@ CHECKLIST:
 
 
 CLASS: GameBoard<br>
+<br>
+FIELDS:<br>
+int boardHeight, boardWidth -> dimensions for the board. Set by parameters of constructor.<br>
+Tile[][] tiles -> A tile object has a JPanel field and this 2d-array constitutes the game board.<br>
+GameLogic gameLogic -> a reference to the game board is passed to the constructor of the game logic object.<br>
 METHODS:<br> 
 generateMainFrame()<br>
 generateTiles()<br>
 <br>
-<br>
+METHODS:<br>
+
+
 CLASS: GameLogic<br>
 <br>
 FIELDS:<br>
