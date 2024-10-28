@@ -9,6 +9,8 @@
 <h1><b>CLASS: Tile</b></h1>
 <b>FIELDS:</b><br>
 JButton button -> represents a tile in the game.<br>
+<b>METHOD:</b><br>
+Getter<br>
 
 <h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
