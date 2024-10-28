@@ -10,12 +10,13 @@ https://www.geeksforgeeks.org/check-instance-15-puzzle-solvable/
 CLASS: GameBoard<br>
 <br>
 <br>
-METHOD: generateMainFrame()
-
-METHOD: generateTiles()
-
-
-CLASS: GameLogic
+METHODS:<br> 
+<br>
+generateMainFrame()<br>
+generateTiles()<br>
+<br>
+<br>
+CLASS: GameLogic<br>
 
 
 
