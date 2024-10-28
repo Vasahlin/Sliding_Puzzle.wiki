@@ -5,8 +5,7 @@ CHECKLIST:
 
 
 
-<h1><b>CLASS: GameBoard</b></h1><br>
-<br>
+<h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
 int boardHeight, boardWidth -> dimensions for the board. Set by parameters of constructor.<br>
 <br>
@@ -20,8 +19,7 @@ generateTiles()<br>
 <br>
 
 
-<h1><b>CLASS: GameLogic</b></h1><br>
-<br>
+<h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
 int emptyTileCol, emptyTileRow -> Keeps track of the XY coordinates of the blank tile<br>
 <br>
