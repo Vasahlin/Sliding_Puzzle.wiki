@@ -15,7 +15,7 @@ Getter<br>
 
 <h1><b>CLASS: GameBoard</b></h1>
 <b>FIELDS:</b><br>
-int boardHeight, boardWidth -> 'dimensions for the board. Set by parameters of constructor.'<br>
+int boardHeight, boardWidth -> 'dimensions for the board. Set by parameters of constructor.'<br><br>
 
 Tile[][] tiles - > 'A tile object has a JPanel field and this 2d-array constitutes the game board.'<br>
 
