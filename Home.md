@@ -36,7 +36,7 @@ METHOD: <i>actionPerformed()</i> - > 'calls performAction in game logic class an
 
 <h1><b>CLASS: GameLogic</b></h1>
 <b>FIELDS:</b><br>
-int emptyTileCol, emptyTileRow - > 'Keeps track of the XY coordinates of the blank tile.'<br>
+int emptyTileCol, emptyTileRow - > 'Keeps track of the XY coordinates of the blank tile.'<br><br>
 
 int[] solvedOrder - > 'Keeps track of the puzzle key. Example: a 2x2 puzzle will produce a array {1,2,3}.'<br>
 
