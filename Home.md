@@ -14,6 +14,7 @@ generateTiles()<br>
 <br>
 <br>
 CLASS: GameLogic<br>
+<br>
 FIELDS:<br>
 int emptyTileCol, emptyTileRow -> Keeps track of the XY coordinates of the blank tile<br>
 <br>
