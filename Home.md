@@ -22,17 +22,13 @@ int[] solvedOrder -> Keeps track of the puzzle key. Example: a 2x2 puzzle will a
 <br>
 GameBoard board -> a reference to the game board object and entailed tiles<br>
 <br>
-
-
-METHODS:
-
-isAdjentToEmpty()
-
-isPuzzledSolved()
-
-
-KLASS: GameState
-METHOD: moveTile()
+METHODS:<br>
+isAdjentToEmpty()<br>
+isPuzzledSolved()<br>
+<br>
+CLASS: GameState<br>
+METHODS:<br>
+moveTile()
 
 
 
