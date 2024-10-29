@@ -1,8 +1,8 @@
 <h1>CHECKLIST:</h1>
 1. Öppna ett repo KLART<br>
 2. Fixa tillgänglighet KLART<br>
-3. Skriva GameBoard<br>
-4. Skriva GameLogic<br> 
+3. Skriva GameBoard (Implementera lockGameState() )<br>
+4. Skriva GameLogic (Implementera movetile, isPuzzleSolved, isBottomRightTileEmpty<br> 
 5. Skriva GameWindow<br>
 6. Implementera show case-bräde<br>
 7. Implementera logik så alla genererade pussel går att lösa<br>
@@ -24,7 +24,7 @@ GameLogic gameLogic - > 'a reference to the game board is passed to the construc
 <b>METHODS:</b><br> 
 JPanel <i>createGameBoard()</i> - > 'A JPanel is generated including buttons and a not enabled button representing the blank tile. Sets action listeners to corresponding tile.'<br>
 
-Array<Integer> <i>generateShuffledValues()</i> - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
+Array<Integer> <i>createShuffledValues()</i> - > 'Returns a shuffled list of integers representing the tiles on the board. 0 represents the blank tile. A sublist of the values before shuffling is passed to the setSolvedOrder method in game logic to keep track of the puzzle key.'<br>
 
 void <i>setEmptyTile()</i> - > 'Sets the text of the tile with value 0 to blank and disables the button to represent the blank tile.'<br
 
