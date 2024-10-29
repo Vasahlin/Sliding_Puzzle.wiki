@@ -2,7 +2,7 @@
 1. Öppna ett repo KLART<br>
 2. Fixa tillgänglighet KLART<br>
 3. Skriva GameBoard (Implementera lockGameState() )<br>
-4. Skriva GameLogic (Implementera movetile, isPuzzleSolved, isBottomRightTileEmpty)<br> 
+4. Skriva GameLogic (Implementera moveTile(), isValidMove() isPuzzleSolved(), isBottomRightTileEmpty())<br> 
 5. Skriva GameWindow<br>
 6. Implementera show case-bräde<br>
 7. Implementera logik så alla genererade pussel går att lösa<br>
