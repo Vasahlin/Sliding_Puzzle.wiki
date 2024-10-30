@@ -9,12 +9,12 @@ KLART:<br>
 7. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
 (8. lägga till .idea till gitignore??)<br>
 9. Implementera logik så alla genererade pussel går att lösa<br>
-<br>
-TO DO:<br>
 10. BUG: Behöver resetta tile color ifall man shufflar efter att ha vunnit<br>
 11. BUG: Behöver resetta moves ifall man shufflar<br>
-12. Features?<br>
+<br>
+TO DO:<br>
 
+12. Features?<br>
 <h1><b>RECORD: Tile</b></h1>
 <b>FIELDS:</b><br>
 JButton button -> 'represents a tile in the game.'<br>
