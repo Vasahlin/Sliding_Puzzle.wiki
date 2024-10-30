@@ -1,10 +1,13 @@
 <h1>CHECKLIST:</h1>
+KLART:<br>
 1. Öppna ett repo KLART<br>
 2. Fixa tillgänglighet KLART<br>
 3. KLAR Skriva GameLogic (Implementera moveTile(), isValidMove() isPuzzleSolved(), isBottomRightTileEmpty())<br> 
 4. KLAR Skriva GameBoard (Implementera lockGameState() )<br>
 5. KLAR Skriva GameWindow<br>
 6. KLAR Implementera show case-bräde<br>
+
+TO DO:<br>
 7. utöka lockGameState();<br>
 8. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
 (9. lägga till .idea till gitignore??)<br>
