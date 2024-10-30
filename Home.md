@@ -5,7 +5,7 @@ KLART:<br>
 3. Skriva GameBoard (Implementera lockGameState() )<br>
 4. Skriva GameWindow<br>
 5. Implementera show case-bräde<br>
-
+<br>
 TO DO:<br>
 6. utöka lockGameState();<br>
 7. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
