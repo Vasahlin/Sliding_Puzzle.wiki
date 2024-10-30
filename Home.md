@@ -11,7 +11,7 @@ KLART:<br>
 9. Implementera logik så alla genererade pussel går att lösa<br>
 10. BUG: Behöver resetta tile color ifall man shufflar efter att ha vunnit<br>
 11. BUG: Behöver resetta moves ifall man shufflar<br>
-12. BUG: Winmessage visar sig inte när spelet är klart
+12. BUG: Winmessage visar sig inte när spelet är klart<br>
 <br>
 TO DO:<br>
 
