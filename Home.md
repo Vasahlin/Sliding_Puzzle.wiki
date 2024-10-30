@@ -15,7 +15,8 @@ KLART:<br>
 <br>
 TO DO:<br>
 
-12. Features?<br>
+13. 4st varningar i GameLogicTest<br>
+14. Features?<br>
 <h1><b>RECORD: Tile</b></h1>
 <b>FIELDS:</b><br>
 JButton button -> 'represents a tile in the game.'<br>
