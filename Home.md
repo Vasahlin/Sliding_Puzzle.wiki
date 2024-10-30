@@ -1,17 +1,19 @@
 <h1>CHECKLIST:</h1>
 KLART:<br>
-1. Fixa tillgänglighet KLART
+1. Fixa tillgänglighet<br>
 2. Skriva GameLogic (Implementera moveTile(), isValidMove() isPuzzleSolved(), isBottomRightTileEmpty())<br> 
 3. Skriva GameBoard (Implementera lockGameState() )<br>
 4. Skriva GameWindow<br>
 5. Implementera show case-bräde<br>
-<br>
-TO DO:<br>
 6. utöka lockGameState();<br>
 7. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
 (8. lägga till .idea till gitignore??)<br>
 9. Implementera logik så alla genererade pussel går att lösa<br>
-10. Features?<br>
+<br>
+TO DO:<br>
+10. BUG: Behöver resetta tile color ifall man shufflar efter att ha vunnit<br>
+11. BUG: Behöver resetta moves ifall man shufflar<br>
+12. Features?<br>
 
 <h1><b>RECORD: Tile</b></h1>
 <b>FIELDS:</b><br>
