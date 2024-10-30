@@ -1,18 +1,17 @@
 <h1>CHECKLIST:</h1>
 KLART:<br>
-1. Öppna ett repo KLART<br>
-2. Fixa tillgänglighet KLART<br>
-3. Skriva GameLogic (Implementera moveTile(), isValidMove() isPuzzleSolved(), isBottomRightTileEmpty())<br> 
-4. Skriva GameBoard (Implementera lockGameState() )<br>
-5. Skriva GameWindow<br>
-6. Implementera show case-bräde<br>
+1. Fixa tillgänglighet KLART
+2. Skriva GameLogic (Implementera moveTile(), isValidMove() isPuzzleSolved(), isBottomRightTileEmpty())<br> 
+3. Skriva GameBoard (Implementera lockGameState() )<br>
+4. Skriva GameWindow<br>
+5. Implementera show case-bräde<br>
 
 TO DO:<br>
-7. utöka lockGameState();<br>
-8. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
-(9. lägga till .idea till gitignore??)<br>
-10. Implementera logik så alla genererade pussel går att lösa<br>
-11. Features?<br>
+6. utöka lockGameState();<br>
+7. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
+(8. lägga till .idea till gitignore??)<br>
+9. Implementera logik så alla genererade pussel går att lösa<br>
+10. Features?<br>
 
 <h1><b>RECORD: Tile</b></h1>
 <b>FIELDS:</b><br>
