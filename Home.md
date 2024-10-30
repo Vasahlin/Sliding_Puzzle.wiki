@@ -5,9 +5,9 @@
 4. KLAR Skriva GameBoard (Implementera lockGameState() )<br>
 5. KLAR Skriva GameWindow<br>
 6. KLAR Implementera show case-bräde<br>
-7. utöka lockGameState();
-8. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())
-(9. lägga till .idea till gitignore??)
+7. utöka lockGameState();<br>
+8. utöka GameWindow med: (Panel som räknar moves), Panel som visar meddelanden, ex "Grattis", Knappar som shufflar, knapp som fuskar(createShowcase())<br>
+(9. lägga till .idea till gitignore??)<br>
 10. Implementera logik så alla genererade pussel går att lösa<br>
 11. Features?<br>
 
